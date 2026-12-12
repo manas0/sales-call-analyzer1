@@ -1,0 +1,97 @@
+[
+  {
+    "id": 1,
+    "transcript": "Sales: Our platform helps manage customer relationships.\nCustomer: Your product is too expensive.\nSales: Thank you for sharing. We can discuss your requirements.",
+    "expected": [
+      {
+        "category": "Pricing",
+        "evidence": "Customer: Your product is too expensive."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "transcript": "Sales: Our platform helps manage customer relationships.\nCustomer: We have no budget this year.\nSales: Thank you for sharing. We can discuss your requirements.",
+    "expected": [
+      {
+        "category": "Budget",
+        "evidence": "Customer: We have no budget this year."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "transcript": "Sales: Our platform helps manage customer relationships.\nCustomer: We are already using another CRM.\nSales: Thank you for sharing. We can discuss your requirements.",
+    "expected": [
+      {
+        "category": "Competitor",
+        "evidence": "Customer: We are already using another CRM."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "transcript": "Sales: Our platform helps manage customer relationships.\nCustomer: Your tool does not support our workflow.\nSales: Thank you for sharing. We can discuss your requirements.",
+    "expected": [
+      {
+        "category": "Features",
+        "evidence": "Customer: Your tool does not support our workflow."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "transcript": "Sales: Our platform helps manage customer relationships.\nCustomer: We have a data privacy concern.\nSales: Thank you for sharing. We can discuss your requirements.",
+    "expected": [
+      {
+        "category": "Security",
+        "evidence": "Customer: We have a data privacy concern."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "transcript": "Sales: Our platform helps manage customer relationships.\nCustomer: We are too busy right now.\nSales: Thank you for sharing. We can discuss your requirements.",
+    "expected": [
+      {
+        "category": "Timing",
+        "evidence": "Customer: We are too busy right now."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "transcript": "Sales: Our platform helps manage customer relationships.\nCustomer: We are not convinced this will work.\nSales: Thank you for sharing. We can discuss your requirements.",
+    "expected": [
+      {
+        "category": "Trust",
+        "evidence": "Customer: We are not convinced this will work."
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "transcript": "Sales: Our platform helps manage customer relationships.\nCustomer: We need manager approval.\nSales: Thank you for sharing. We can discuss your requirements.",
+    "expected": [
+      {
+        "category": "Approval",
+        "evidence": "Customer: We need manager approval."
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "transcript": "Sales: Our platform helps manage customer relationships.\nCustomer: Migration sounds complicated.\nSales: Thank you for sharing. We can discuss your requirements.",
+    "expected": [
+      {
+        "category": "Implementation",
+        "evidence": "Customer: Migration sounds complicated."
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "transcript": "Sales: Our platform helps manage customer relationships.\nCustomer: This looks useful. Please send the brochure.\nSales: Thank you for sharing. We can discuss your requirements.",
+    "expected": []
+  }
+]

@@ -1,0 +1,1 @@
+{"name":"sales-call-analyzer","version":"1.0.0","private":true,"scripts":{"dev":"next dev","build":"next build","start":"next start","evaluate":"node evaluate.mjs"},"dependencies":{"next":"^16.5.1","react":"^19.0.0","react-dom":"^19.0.0"},"type":"module"}
